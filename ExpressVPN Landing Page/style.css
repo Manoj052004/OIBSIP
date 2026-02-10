@@ -1,0 +1,160 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6; /* Improved readability */
+}
+.btn{
+    color: #ffffff;
+}
+
+/* Navbar - Fixed Alignment */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+
+.nav-links li { margin-left: 20px; }
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+/* Hero Section */
+.hero {
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    color: rgb(249, 244, 244);
+    padding: 0 20px;
+    
+}
+
+
+/* Features - Fixed Alignment */
+.features {
+    display: flex;
+    flex-wrap: wrap; /* Allows wrapping on smaller screens */
+    justify-content: center;
+    gap: 30px;
+    padding: 80px 10%;
+    background: white;
+}
+
+.feature-card {
+    flex: 1;
+    min-width: 250px; /* Prevents cards from getting too thin */
+    max-width: 350px;
+    text-align: center;
+    padding: 30px;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Testimonials - Fixed Alignment */
+.testimonials {
+    padding: 80px 10%;
+    background-color: #f4f7f6;
+    text-align: center;
+}
+
+.testimonial-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.testimonial-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    flex: 1;
+    min-width: 300px;
+    max-width: 450px;
+}
+
+/* Pricing - Fixed Alignment */
+.pricing {
+    padding: 80px 10%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch; /* Makes cards same height */
+    gap: 30px;
+}
+
+.price-card {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid #eee;
+    text-align: center;
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Aligns button to bottom */
+}
+
+/* Mobile Responsiveness - THE FIX */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        padding: 0;
+    }
+
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .features, .pricing, .testimonial-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .price-card.featured {
+        transform: scale(1); /* Remove scale on mobile for better fit */
+        margin: 20px 0;
+    }
+}
